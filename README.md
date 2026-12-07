@@ -12,6 +12,8 @@ I study how climate projections, satellite observations and machine learning can
 
 ## Selected publications
 
+- [Lake surface area forecasting using integrated satellite-SARIMA-long-short-term memory model](https://doi.org/10.1007/s00500-026-11345-4) · *Soft Computing*, 2026
+
 - [Drought forecasting in Canada using deep learning and CMIP6 projections](https://doi.org/10.3390/cli12080119) · *Climate*, 2024
 - [Current and future flood susceptibility mapping using machine learning, remote sensing and GIS](https://doi.org/10.1016/j.jhydrol.2024.130936) · *Journal of Hydrology*, 2024
 - [Forecasting groundwater anomalies using satellite observations and machine learning](https://doi.org/10.1016/j.jhydrol.2022.128052) · *Journal of Hydrology*, 2022
